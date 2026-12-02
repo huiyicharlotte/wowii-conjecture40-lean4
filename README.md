@@ -1,5 +1,6 @@
 # Written on the Wall II — Conjecture 40: Dual FVS Star-Condition Framework & Lean 4 Formalization
 
+[![DOI](https://zenodo.org/badge/github/1480723293.svg)](https://doi.org/10.5281/zenodo.24750204)
 [![Lean 4](https://img.shields.io/badge/Lean-4.33.1-blue.svg)](https://lean-lang.org/)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](LICENSE)
 [![Sorry Count](https://img.shields.io/badge/sorry-0-brightgreen.svg)](#verified-theorems)
@@ -128,6 +129,20 @@ The full bipartite case of Conjecture 40 (`R1.H1` / `R2.H1`) is reduced to closi
 
 - **Problem statement & formal definitions**: [`google-deepmind/formal-conjectures`](https://github.com/google-deepmind/formal-conjectures) (commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Apache-2.0) and [Left to Solve](https://lefttosolve.com/p/WrittenOnTheWallII.GraphConjecture40.conjecture40).
 - **Human + AI workflow disclosure**: Mathematical exploration, Python/SAT counterexample testing, and Lean 4 formalization were conducted by [HuiyiCharlotte](https://github.com/huiyicharlotte) in collaboration with AI coding agents (Gemini / Antigravity). Every theorem claimed in this repository is mechanically verified by the Lean 4 kernel with zero `sorry` and no custom axioms.
+
+### Citation
+
+```bibtex
+@software{huiyicharlotte_2026_wowii40,
+  author       = {HuiyiCharlotte},
+  title        = {{Written on the Wall II — Conjecture 40: Dual FVS Star-Condition Framework \& Lean 4 Formalization}},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.24750204},
+  url          = {https://doi.org/10.5281/zenodo.24750204}
+}
+```
 
 ---
 
